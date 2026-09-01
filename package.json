@@ -1,6 +1,6 @@
 {
   "name": "@ntlab/sms-gateway",
-  "version": "3.2.2",
+  "version": "3.2.3",
   "description": "SMS Gateway",
   "main": "app.js",
   "scripts": {
@@ -8,7 +8,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/tohenk/node-sms-gateway.git"
+    "url": "git+https://github.com/tohenk/node-sms-gateway.git"
   },
   "keywords": [
     "sms",
@@ -21,13 +21,13 @@
   },
   "homepage": "https://github.com/tohenk/node-sms-gateway#readme",
   "dependencies": {
-    "@ntlab/ntlib": "^2.9.1",
+    "@ntlab/ntlib": "^2.10.0",
     "@ntlab/sequelize-manager": "^1.4.1",
-    "@ntlab/work": "^2.7.0",
+    "@ntlab/work": "^2.9.0",
     "@sequelize/core": "^7.0.0-alpha.48",
     "@sequelize/mysql": "^7.0.0-alpha.48",
-    "ini": "^5.0.0",
-    "mysql2": "^3.22.4",
+    "ini": "^7.0.0",
+    "mysql2": "^3.24.2",
     "socket.io": "^4.8.3",
     "socket.io-client": "^4.8.3"
   },
